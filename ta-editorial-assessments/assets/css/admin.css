@@ -1,0 +1,71 @@
+/**
+ * TA Editorial Assessments - Admin Styles
+ */
+
+.ta-assessments-meta-wrapper .ta-field {
+    margin-bottom: 15px;
+}
+
+.ta-assessments-meta-wrapper label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.ta-duration-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.ta-char-counter {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+.ta-rubric-wrapper {
+    margin-top: 10px;
+}
+
+.ta-rubric-row {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    position: relative;
+}
+
+.ta-rubric-row .ta-remove-row {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #a00;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.ta-rubric-row .ta-remove-row:hover {
+    color: #f00;
+}
+
+.ta-rubric-row .ta-field {
+    margin-bottom: 10px;
+}
+
+.ta-rubric-row .ta-field:last-child {
+    margin-bottom: 0;
+}
+
+.ta-rubric-row label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.ta-rubric-row .ta-points-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
